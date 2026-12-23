@@ -48,13 +48,6 @@ I enjoy learning new technologies and turning creative ideas into interactive di
 
 My goal is to become a professional Full Stack Developer, work on real-world applications, improve my problem-solving skills, and contribute to innovative development projects.
 
-## 📫 Connect With Me
-
-- GitHub: 
-- LinkedIn: YOUR-LINKEDIN-URL
-- Email: YOUR-EMAIL
-
----
 
 ⭐ Thanks for visiting my GitHub profile!
 
