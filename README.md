@@ -1,16 +1,61 @@
-# React + Vite
+# 👋 Hi, I'm Mukul Parmale
 
-This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
+### 💻 Aspiring Frontend Developer | Full Stack Developer
 
-Currently, two official plugins are available:
+<p align="center">
+  <img src="./src/assets/profile.png" alt="Mukul Parmale Profile" width="180" style="border-radius: 50%;" />
+</p>
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## 🚀 About Me
 
-## React Compiler
+I'm an aspiring Frontend Developer passionate about building modern, responsive, and user-friendly web applications.
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+I enjoy learning new technologies and turning creative ideas into interactive digital experiences. Currently, I'm improving my frontend and backend development skills by building real-world projects.
 
-## Expanding the Oxlint configuration
+## 🛠️ My Technical Skills
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and Oxlint's TypeScript related rules in your project.
+**Frontend Development**
+- HTML5
+- CSS3
+- JavaScript
+- TypeScript
+- React.js
+- Tailwind CSS
+- Bootstrap
+
+**Backend Development**
+- Node.js
+- Express.js
+
+**Tools**
+- Git
+- GitHub
+- VS Code
+
+## 📂 My Projects
+
+| Project | Technologies |
+|---|---|
+| Personal Portfolio | React, Tailwind CSS |
+| E-commerce Website | HTML, CSS, JavaScript |
+| Todo List App | React, LocalStorage |
+| Weather App | React, API |
+| Calculator App | JavaScript |
+| Movie Browsing App | React |
+| Basic Blog Website | HTML, CSS |
+
+## 🎯 Career Objective
+
+My goal is to become a professional Full Stack Developer, work on real-world applications, improve my problem-solving skills, and contribute to innovative development projects.
+
+## 📫 Connect With Me
+
+- GitHub: 
+- LinkedIn: YOUR-LINKEDIN-URL
+- Email: YOUR-EMAIL
+
+---
+
+⭐ Thanks for visiting my GitHub profile!
+
+**Let's build something amazing together!**
